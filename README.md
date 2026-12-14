@@ -22,16 +22,15 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 
 - Halo 2 unmodified 1.5 `default.xbe`
 - A modded Xbox or the xemu emulator. Xbox needs as much overclocking as you can give it to hit the frame target.
-- [Lunar IPS](https://fusoya.eludevisibility.org/projects.html) or any other IPS patcher.
+- [Lunar IPS](https://www.romhacking.net/utilities/240/) or any other IPS patcher.
 
 ## Installation
 
-1. **Back up your v1.5 `default.xbe`.** Lunar IPS changes the file in place.
-2. Check that its MD5 is `1865a0342023295d83a0ad4f3a82c9b4`. On Windows: `certutil -hashfile default.xbe MD5`
-3. Open Lunar IPS and click **Apply IPS Patch**.
-4. Select `CriminalHalo260FPS_1.5.ips`.
-5. Select your `default.xbe`. If it isn’t listed, set the file type to **All files (\*.\*)**.
-6. Put the patched file back:
+1. **Obtain your v1.5 `default.xbe` from E:\TDATA\4D530064\$U.** Make a backup before modification.
+2. Open Lunar IPS, or another IPS patcher, and click **Apply IPS Patch**.
+3. Select `CriminalHalo260FPS_1.5.ips`.
+4. Select your `default.xbe`. If it isn’t listed, set the file type to **All files (\*.\*)**.
+5. Put the patched file back:
    - **Xbox:** FTP it over the `default.xbe` in your Halo 2 folder.
    - **xemu:** rebuild your disc image with the patched `default.xbe` (for example with `extract-xiso`).
 
@@ -40,7 +39,7 @@ The patched file should be **4,927,488 bytes** with MD5 `b7a55f34ba26d76ab8dcfd7
 ## Known issues
 
 - **Screen tearing** is expected with vsync off.
-- Smoothed motion is drawn up to one tick (33 ms) behind the simulation.
+- Fully charged plasma pistol glow is missing. 
 
 ---
 
