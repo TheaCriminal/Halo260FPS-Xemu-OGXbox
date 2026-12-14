@@ -13,7 +13,7 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 - **Effects and contrails** are updated against the same smoothed pose that gets drawn.
 - **Vsync off.** Gameplay stays capped at 60.
 - **Left stick deadzone** reduced from about 27.5% to 5%. The right (aim) stick is unchanged.
-- **Insignia memory fix:** the game’s memory pool is 1 MB smaller.
+- **Insignia memory fix:** the game’s memory pool is 1 MB smaller to prevent crashing on login.
 
 ## Tick rate, super bouncing and online play
 
