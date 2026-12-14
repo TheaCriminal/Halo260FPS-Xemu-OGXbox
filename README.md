@@ -194,4 +194,4 @@ A slot is blended only if unit, player field `+8`, weapon, both models and node 
 
 ## Credits
 
-The two 60 FPS bytes come from the existing 60 FPS patch for v1.5.
+The two 60 FPS bytes come from the existing [60 FPS Patch](https://github.com/icup321/XboxGraphicalPatches/blob/main/60%20FPS%20Patches/Halo%202%20(60%20FPS%20Patch%20for%20v1.5).ips) for v1.5.
