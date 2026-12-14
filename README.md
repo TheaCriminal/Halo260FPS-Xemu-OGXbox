@@ -1,6 +1,6 @@
 # Halo 2 (Original Xbox, v1.5): 60 FPS + Frame Interpolation
 
-An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily overclocked CPU/GPU Xbox. 128 MB not required. Works online with insignia / Xlink Kai without issue. 
+An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily overclocked CPU/GPU Xbox. 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
 
 ## Video
 
