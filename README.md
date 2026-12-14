@@ -1,6 +1,6 @@
 # Halo 2 (Original Xbox, v1.5): 60 FPS + Frame Interpolation
 
-An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the game simulation ( tick rate ) stays at its original 30 Hz.
+An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz.
 
 ## Features
 
