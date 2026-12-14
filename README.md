@@ -2,6 +2,10 @@
 
 An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily overclocked CPU/GPU Xbox. 128 MB not required. Works online with insignia / Xlink Kai without issue. 
 
+## Video
+
+[![Watch the video](https://img.youtube.com/vi/tOAr1-S9baw/maxresdefault.jpg)](https://www.youtube.com/watch?v=tOAr1-S9baw)
+
 ## Features
 
 - **60 fps** frame rate (stock gameplay is locked to 30).
