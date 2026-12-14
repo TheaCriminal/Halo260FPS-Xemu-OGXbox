@@ -29,7 +29,7 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 1. **Back up your v1.5 `default.xbe`.** Lunar IPS changes the file in place.
 2. Check that its MD5 is `1865a0342023295d83a0ad4f3a82c9b4`. On Windows: `certutil -hashfile default.xbe MD5`
 3. Open Lunar IPS and click **Apply IPS Patch**.
-4. Select `Halo_2_v1_5_full_patch.ips`.
+4. Select `CriminalHalo260FPS_1.5.ips`.
 5. Select your `default.xbe`. If it isn’t listed, set the file type to **All files (\*.\*)**.
 6. Put the patched file back:
    - **Xbox:** FTP it over the `default.xbe` in your Halo 2 folder.
