@@ -21,7 +21,7 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 ## Requirements
 
 - Halo 2 unmodified 1.5 `default.xbe`
-- A modded Xbox or the xemu emulator. A patched XBE no longer passes Microsoft’s signature check.
+- A modded Xbox or the xemu emulator. Xbox needs as much overclocking as you can give it to hit the frame target.
 - [Lunar IPS](https://fusoya.eludevisibility.org/projects.html) or any other IPS patcher.
 
 ## Installation
