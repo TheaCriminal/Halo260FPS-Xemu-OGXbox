@@ -194,4 +194,4 @@ A slot is blended only if unit, player field `+8`, weapon, both models and node 
 
 ## Credits
 
-The two 60 FPS bytes come from the existing 60 FPS patch for v1.5. The object interpolation was first built for the Halo 2 HD mod XBE and ported to the standard v1.5 build.
+The two 60 FPS bytes come from the existing 60 FPS patch for v1.5.
