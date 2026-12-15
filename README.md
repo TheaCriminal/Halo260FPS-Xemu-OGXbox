@@ -2,10 +2,6 @@
 
 An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily [Overclocked CPU/GPU Xbox](https://github.com/jws325/XboxAutoOverclock). 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
 
-## 60 FPS Video
-
-[![Watch the video](https://img.youtube.com/vi/tOAr1-S9baw/maxresdefault.jpg)](https://www.youtube.com/watch?v=tOAr1-S9baw)
-
 ## Features
 
 - **60 fps** frame rate (stock gameplay is locked to 30).
@@ -16,6 +12,10 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 - **Insignia memory fix:** the game’s memory pool is 1 MB smaller to prevent crashing on login.
 - **Adjustable FOV** up to 110 (stock is 70)
 - **Weapon offsets** Corrects problems caused when only increasing FOV
+
+## 60 FPS Video
+
+[![Watch the video](https://img.youtube.com/vi/tOAr1-S9baw/maxresdefault.jpg)](https://www.youtube.com/watch?v=tOAr1-S9baw)
 
 ## 90 FOV Screenshot
 <img width="1922" height="1112" alt="image" src="https://github.com/user-attachments/assets/4c0ead34-af4c-4e74-8d82-f7146aeb7c29" />
