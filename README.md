@@ -43,7 +43,8 @@ The patched file should be **4,927,488 bytes** with MD5 `b7a55f34ba26d76ab8dcfd7
 ## Known issues
 
 - **Screen tearing** is expected with vsync off.
-- Fully charged plasma pistol glow is missing. 
+- Fully charged plasma pistol glow is missing.
+- Vehicles aren't being interpolated correctly when driven.
 
 ---
 
