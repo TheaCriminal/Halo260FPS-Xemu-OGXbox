@@ -42,8 +42,7 @@ An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed ani
 5. Put the patched file back:
    - **Xbox:** FTP it over the `default.xbe` in your Halo 2 folder.
    - **xemu:** rebuild your disc image with the patched `default.xbe` (for example with `extract-xiso`).
-
-The patched file should be **4,927,488 bytes** with MD5 `b7a55f34ba26d76ab8dcfd7bc586210f` and SHA-1 `4f576cb149ce2dc7a9de374ea2cdcd65de33e61a`.
+6. Place the `config.ini` in the same folder as the default.xbe after making the edits you want.
 
 ## Known issues
 
