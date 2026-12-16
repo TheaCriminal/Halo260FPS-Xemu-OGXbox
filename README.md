@@ -1,15 +1,15 @@
-# Halo 2 (Original Xbox, v1.5): 60 FPS + Frame Interpolation
+# Halo 2 (Original Xbox, v1.5): Uncapped FPS + Frame Interpolation
 
-An IPS patch for the v1.5 `default.xbe` that renders at 60 fps with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily [Overclocked CPU/GPU Xbox](https://github.com/jws325/XboxAutoOverclock). 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
+An IPS patch for the v1.5 `default.xbe` that renders at an uncapped framte rate with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily [Overclocked CPU/GPU Xbox](https://github.com/jws325/XboxAutoOverclock). 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
 
 ## Features
 
-- **60 fps** frame rate (stock gameplay is locked to 30).
+- **Uncapped fps** | The Xbox is limited to 60 hz so above 60 FPS intended for Xemu.
 - **Frame interpolation** for world objects, first-person arms and weapons, and the camera motion built into first-person animations (melee, reload).
 - **Effects and contrails** are updated against the same smoothed pose that gets drawn.
-- **Vsync off.** Gameplay stays capped at 60.
+- **Vsync off.** | Gameplay stays capped at 60.
 - **Left stick deadzone** reduced from about 27.5% to 5%. The right (aim) stick is unchanged.
-- **Insignia memory fix:** the game’s memory pool is 1 MB smaller to prevent crashing on login.
+- **Insignia memory fix:** | The game’s memory pool is 1 MB smaller to prevent crashing on login.
 - **Adjustable FOV** up to 110 (stock is 70)
 - **Weapon offsets** corrects problems caused when only increasing FOV
 - **Fan Override** for users running an overclock
