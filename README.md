@@ -1,6 +1,6 @@
 # Halo 2 (Original Xbox, v1.5): Uncapped FPS + Frame Interpolation
 
-An IPS patch for the v1.5 `default.xbe` that renders at an uncapped framte rate with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily [Overclocked CPU/GPU Xbox](https://github.com/jws325/XboxAutoOverclock). 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
+An IPS patch for the v1.5 `default.xbe` that renders at an uncapped frame rate with smoothed animation while the tick rate stays at its original 30 Hz. Best used with Xemu but will work on a heavily [Overclocked CPU/GPU Xbox](https://github.com/jws325/XboxAutoOverclock). 128 MB not required as the patch stays within the 64 MB budget of the stock Xbox. Works online with insignia / Xlink Kai without issue. 
 
 ## Features
 
