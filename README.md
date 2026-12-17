@@ -7,7 +7,7 @@ An IPS patch for the v1.5 `default.xbe` that renders at an uncapped frame rate w
 - **Uncapped fps** | The Xbox is limited to 60 hz so above 60 FPS intended for Xemu.
 - **Frame interpolation** for world objects, first-person arms and weapons, and the camera motion built into first-person animations (melee, reload).
 - **Effects and contrails** are updated against the same smoothed pose that gets drawn.
-- **Vsync off.** | Gameplay stays capped at 60.
+- **Vsync off.** | Gameplay stays capped at the chosen framerate limit
 - **Left stick deadzone** reduced from about 27.5% to 5%. The right (aim) stick is unchanged.
 - **Insignia memory fix:** | The game’s memory pool is 1 MB smaller to prevent crashing on login.
 - **Adjustable FOV** up to 110 (stock is 70)
