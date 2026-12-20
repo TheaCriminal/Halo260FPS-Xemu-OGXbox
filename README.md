@@ -8,7 +8,8 @@ An IPS patch for the v1.5 `default.xbe` that renders at an uncapped frame rate w
 - **Frame interpolation** for world objects, first-person arms and weapons, and the camera motion built into first-person animations (melee, reload).
 - **Effects and contrails** are updated against the same smoothed pose that gets drawn.
 - **Vsync off.** | Gameplay stays capped at the chosen framerate limit
-- **Left stick deadzone** reduced from about 27.5% to 5%. The right (aim) stick is unchanged.
+- **Adjustable Deadzones** | Can be set to what you like in the config file
+- **Modern Aiming** has been ported from Project Cartographer. Set in the config file.
 - **Insignia memory fix:** | The game’s memory pool is 1 MB smaller to prevent crashing on login.
 - **Adjustable FOV** up to 110 (stock is 70)
 - **Weapon offsets** corrects problems caused when only increasing FOV
